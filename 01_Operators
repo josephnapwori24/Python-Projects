@@ -1,0 +1,25 @@
+#Arithmetic Operators
+a = 24
+b = 8
+print("a+b= ", a + b)
+print("a-b= ", a - b)
+print("a*b= ", a * b)
+print("a/b= ", a / b)
+
+#Assignment Operators
+
+
+c += 10
+d += 3
+c += d
+print("c+=d", c)
+
+#Comparison Operators
+x = 10
+y = 20
+print("x > y: ", x > y)
+print("x < y: ", x < y)
+print("x == y: ", x == y)
+print("x != y: ", x != y)
+print("x >= y: ", x >= y)
+print("x <= y: ", x <= y)

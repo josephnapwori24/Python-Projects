@@ -1,0 +1,11 @@
+# Input functions representation and Concatenation
+
+a = input("Enter your name: ")
+print(f"Hello, {a}! Welcome to Python programming.")
+
+
+#Typecasting Inputs
+
+a = input("Enter your First Name: ")
+b = input("Enter your Last Name: ")
+print(f"The Sum is: {str(int(a) + int(b))}")
